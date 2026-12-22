@@ -1,0 +1,14 @@
+{
+    "Model": "Decision Tree",
+    "Test Samples": 251930,
+    "Accuracy": 0.9990791092763863,
+    "Precision": 0.995545343711901,
+    "Recall": 0.9990118577075099,
+    "F1 Score": 0.9972755883320025,
+    "False Positive Rate": 0.0009072416987384566,
+    "ROC-AUC": 0.9996027227138797,
+    "Average Latency (ms)": 2.035154000041075,
+    "Median Latency (ms)": 1.8333999905735254,
+    "95th Percentile Latency (ms)": 3.1266499834600814,
+    "Maximum Latency (ms)": 5.320299998857081
+}
